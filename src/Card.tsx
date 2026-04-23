@@ -1,6 +1,6 @@
 interface CardProps {
     rank: '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | 'j' | 'q' | 'k' | 'a';
-    suit: 'diams' | 'hearts' | 'clubs' | 'spades';
+    suit: 'clubs' | 'hearts' | 'diams' | 'spades';
 }
 
 const Card = (props: CardProps) => {
