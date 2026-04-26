@@ -3,7 +3,7 @@ interface CardProps {
     suit: 'clubs' | 'hearts' | 'diams' | 'spades';
 }
 
-const Card = (props: CardProps) => {
+const CardPoker = (props: CardProps) => {
     let cardSuit: string = '';
     if (props.suit === 'diams') {
         cardSuit = '♦';
@@ -20,11 +20,11 @@ const Card = (props: CardProps) => {
     return (
         <>
         <span className={cardClasses}>
-    <span className="rank">{props.rank.toUpperCase()}</span>
-    <span className="suit">{cardSuit}</span>
-</span>
+            <span className="rank">{props.rank.toUpperCase()}</span>
+            <span className="suit">{cardSuit}</span>
+        </span>
         </>
     );
 };
 
-export default Card;
+export default CardPoker;

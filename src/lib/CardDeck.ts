@@ -20,10 +20,14 @@ class CardDeck {
        return deleteElement[0];
     }
 
+
     getCards(howMany:number) {
+        const arrCards: Card[] = [];
         for (let i = 0; i < howMany; i++) {
-            console.log(this.getCard());
+            const card = this.getCard()
+            arrCards.push(card);
         }
+        return arrCards;
     }
 }
 
