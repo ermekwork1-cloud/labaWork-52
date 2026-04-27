@@ -1,8 +1,11 @@
-class Card {
-    public rank: string;
-    public suit: string;
+export type Rank = "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10" | "j" | "q" | "k" | "a";
+export type Suit = "diams" | "hearts" | "clubs" | "spades";
 
-    constructor(rank: string, suit: string) {
+class Card {
+    public rank: Rank;
+    public suit: Suit;
+
+    constructor(rank: Rank,  suit: Suit) {
         this.rank = rank;
         this.suit = suit;
     }

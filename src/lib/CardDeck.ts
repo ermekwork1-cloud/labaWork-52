@@ -1,9 +1,9 @@
-import Card from "./Card.ts"
+import Card, { type Rank, type Suit } from "./Card.ts";
 
 class CardDeck {
     public cardDeck: Card [] = [];
-    private suites: string[] = ["clubs", "hearts", "diams", "spades"];
-    private ranks: string[] = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'j', 'q', 'k', 'a'];
+    private suites: Suit[] = ["diams", "hearts", "clubs", "spades"];
+    private ranks: Rank[] = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'j', 'q', 'k', 'a']
 
     constructor() {
         this.suites.forEach(suite => {
